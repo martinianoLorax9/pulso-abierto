@@ -1,0 +1,159 @@
+
+/* Configuración General */
+* {
+box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif; 
+  background-color:1f5f9;
+  color: #1e293b; 
+  line-height:1.6;
+}
+
+/* ENCABEZADO */
+header {
+  background-color: #172a40;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* CONTENIDO ADICIONAL */
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* SECCIONES */
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  min-width: 0;
+}
+
+h2 {
+  margin-top: 0;
+  color: #172a40;
+  font-size: 1.4rem;
+}
+
+/* FORMULARIO Y BOTON */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  min-height: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* ESTADO DE LA CONSULTA */
+#estado-consulta {
+  background-color: #eff6ff;
+  border-left: 5px solid #2563eb;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom:  0; 
+  overflow-wrap: anywhere;
+}
+
+/* TARJETAS DE CRIPTOMONEDAS */
+#resultados {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+#resultados article {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#resultados article h3 {
+  color: #1d4ed8;
+  margin-top: 0;
+}
+
+#resultados article p {
+  margin-bottom: 0;
+}
+
+/* PIE DE PAGINA */
+footer {
+  background-color: #172a40;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px; 
+}
+
+footer p {
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
+
+/* DISEÑO PARA DISPOSITIVOS MOVILES */
+@media (max-width: 600px) {
+  header {
+    padding: 25px 15px;
+  }
+
+  header h1 {
+    font-size: 1.7rem;
+  }
+
+  main {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  #resultados {
+    grid-template-columns: 1fr;
+  }
+  
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+}
