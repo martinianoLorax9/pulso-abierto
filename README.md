@@ -87,3 +87,11 @@ Documentación y configuración
 Esta documentación refleja los comandos definidos en "package.json", las tecnologías y herramientas utilizadas y la configuración real del proyecto.
 
 Las variables de entorno se documentan únicamente por su nombre y finalidad. Las claves privadas no deben incluirse en el repositorio ni en este archivo.
+
+Verificación final:
+
+Pruebas ejecutadas: npm run test - resultado satisfactorio.
+Build: generado correctamente mediante npm run build.
+Preview: comprobado localmente mediante npm run preview.
+Despliegue: realizado correctamente en Vercel. Aplicación pública disponible.
+Fecha de verificación 9/12/2026
